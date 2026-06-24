@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Milana</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap');
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+body{
+font-family:Inter, sans-serif;
+background:#070A12;
+color:#fff;
+overflow-x:hidden;
+}
+.glow{
+position:fixed;
+width:500px;
+height:500px;
+background:radial-gradient(circle, rgba(140,90,255,0.25), transparent 60%);
+filter:blur(60px);
+top:-100px;
+left:-100px;
+z-index:-1;
+}
+.glow2{
+position:fixed;
+width:500px;
+height:500px;
+background:radial-gradient(circle, rgba(0,200,255,0.15), transparent 60%);
+filter:blur(80px);
+bottom:-120px;
+right:-120px;
+z-index:-1;
+}
+.container{
+max-width:1100px;
+margin:auto;
+padding:60px 20px;
+}
+.hero{
+min-height:80vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+}
+h1{
+font-size:4rem;
+font-weight:800;
+letter-spacing:2px;
+}
+.subtitle{
+color:#b8b8b8;
+margin-top:10px;
+font-size:1.1rem;
+}
+.tagline{
+margin-top:25px;
+max-width:600px;
+color:#d1d1d1;
+line-height:1.7;
+}
+.buttons{
+display:flex;
+gap:15px;
+margin-top:30px;
+flex-wrap:wrap;
+}
+.btn{
+padding:12px 18px;
+border-radius:12px;
+background:rgba(255,255,255,0.06);
+border:1px solid rgba(255,255,255,0.1);
+color:white;
+text-decoration:none;
+transition:0.3s;
+}
+.btn:hover{
+transform:translateY(-3px);
+background:rgba(255,255,255,0.12);
+}
+section{
+margin-top:90px;
+}
+h2{
+font-size:1.8rem;
+margin-bottom:20px;
+}
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:15px;
+}
+.card{
+background:rgba(255,255,255,0.05);
+border:1px solid rgba(255,255,255,0.08);
+padding:20px;
+border-radius:18px;
+backdrop-filter:blur(10px);
+transition:0.3s;
+}
+.card:hover{
+transform:translateY(-5px);
+background:rgba(255,255,255,0.08);
+}
+.small{
+color:#b8b8b8;
+font-size:0.9rem;
+margin-top:8px;
+}
+.links a{
+display:block;
+margin-top:10px;
+color:#9d7bff;
+text-decoration:none;
+}
+.footer{
+margin-top:80px;
+text-align:center;
+color:#777;
+font-size:0.9rem;
+}
+</style>
+</head>
+<body>
+<div class="glow"></div>
+<div class="glow2"></div>
+<div class="container">
+<div class="hero">
+<h1>Милана</h1>
+<div class="subtitle">17 лет • жизнь в движении</div>
+<p class="tagline">
+Я люблю состояние, когда жизнь не стоит на месте — спорт, путешествия, новые места, новые мысли.
+Мне важно понимать мир вокруг и иногда — просто чувствовать его без объяснений.
+</p>
+<div class="buttons">
+<a class="btn" href="#about">Обо мне</a>
+<a class="btn" href="#interests">Интересы</a>
+<a class="btn" href="#travel">Путешествия</a>
+<a class="btn" href="#links">Связь</a>
+</div>
+</div>
+<section id="about">
+<h2>Обо мне</h2>
+<div class="card">
+Я человек, который живёт в движении — физическом и внутреннем.
+Мне важно развиваться, пробовать новое, менять точки зрения и не застревать на одном месте.
+Я люблю разбираться в людях, в себе, в ситуациях.
+Не поверхностно — а так, чтобы понимать суть.
+Философия для меня — это не теория, а способ смотреть на жизнь.
+</div>
+</section>
+<section id="interests">
+<h2>Интересы</h2>
+<div class="grid">
+<div class="card">
+Спорт
+<div class="small">дисциплина, энергия, развитие</div>
+</div>
+<div class="card">
+Философия
+<div class="small">вопросы, смысл, восприятие мира</div>
+</div>
+<div class="card">
+Путешествия ✈️
+<div class="small">новые места, атмосферы, свобода</div>
+</div>
+<div class="card">
+Саморазвитие
+<div class="small">движение вперёд каждый день</div>
+</div>
+<div class="card">
+Музыка
+<div class="small">настроение и состояние</div>
+</div>
+<div class="card">
+Люди
+<div class="small">их истории и характер</div>
+</div>
+</div>
+</section>
+<section id="travel">
+<h2>Путешествия</h2>
+<div class="card">
+Мне нравится ощущение новых городов — когда всё незнакомо, и ты просто наблюдаешь жизнь вокруг.
+Каждое место даёт другое состояние:
+тишина, шум, море, улицы, аэропорты — всё это будто разные версии мира.
+</div>
+</section>
+<section id="links">
+<h2>Связь со мной</h2>
+<div class="card">
+<div class="links">
+<a href="https://t.me/thersanov" target="_blank">Telegram</a>
+<a href="https://www.tiktok.com/@onlyparamour?_r=1&_t=ZS-97Snm0xuAAH" target="_blank">TikTok</a>
+</div>
+</div>
+</section>
+<div class="footer">
+© 2026 • Milana • made with vibe
+</div>
+</div>
+</body>
+</html>
